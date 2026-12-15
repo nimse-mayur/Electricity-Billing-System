@@ -1,0 +1,6 @@
+# Copy this file to private.properties and fill in your local values.
+EBS_PAYMENT_UPI_ID=your-upi-id@example
+EBS_DB_USER=your-mysql-username
+EBS_DB_PASSWORD=your-mysql-password
+# Optional; defaults to a local MySQL database.
+# EBS_DB_URL=jdbc:mysql://localhost:3306/bill_system?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
